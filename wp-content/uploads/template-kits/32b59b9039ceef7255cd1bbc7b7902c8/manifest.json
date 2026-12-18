@@ -1,0 +1,1239 @@
+{
+    "manifest_version": "1.0.19",
+    "title": "Otowash \u2013 Car Washing & Cleaning Services Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Appointment",
+            "screenshot": "screenshots\/metform-appointment.jpg",
+            "source": "templates\/metform-appointment.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/metform-appointment\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/single-post\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Contact",
+            "screenshot": "screenshots\/metform-contact.jpg",
+            "source": "templates\/metform-contact.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/metform-contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/templatekit.jegtheme.com\/otowash\/template-kit\/404-page\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "MetForm",
+            "version": "1.4.9",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.2.4",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor - Header, Footer & Blocks",
+            "version": "1.5.9",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "1.11.0",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "JegStudio"
+        }
+    ],
+    "images": [
+        {
+            "filename": "man-worker-washing-luxury-car-on-a-car-wash-e1627461484260.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/man-worker-washing-luxury-car-on-a-car-wash-e1626922938435-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 268829,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PYWWGW7"
+        },
+        {
+            "filename": "high-pressured-water-modern-black-automobile-get-cleaned-inside-of-car-wash-station-e1627461502646.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/high-pressured-water-modern-black-automobile-get-cleaned-inside-of-car-wash-station-e1626946365277-800x1199.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 140557,
+            "dimensions": [
+                1000,
+                1498
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-4L5X4XT"
+        },
+        {
+            "filename": "cropped-view-of-car-cleaner-polishing-car-with-buffer-machine-e1627461552359.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/cropped-view-of-car-cleaner-polishing-car-with-buffer-machine-800x1199.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 96943,
+            "dimensions": [
+                1000,
+                1498
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-G6GMAG8"
+        },
+        {
+            "filename": "portrait-of-smiling-male-customer-service-operator-TY8KVBN.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/portrait-of-smiling-male-customer-service-operator-TY8KVBN-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 104878,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-TY8KVBN"
+        },
+        {
+            "filename": "modern-vehicle-in-the-car-wash-e1627461475749.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/modern-vehicle-in-the-car-wash-800x544.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 301461,
+            "dimensions": [
+                1820,
+                1238
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-P65MSUQ"
+        },
+        {
+            "filename": "modern-brush-car-wash-e1627461448462.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/modern-brush-car-wash-800x520.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 265244,
+            "dimensions": [
+                1920,
+                1248
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PF9HJTP"
+        },
+        {
+            "filename": "high-pressured-water-modern-black-automobile-get-cleaned-inside-of-car-wash-station-3-e1627461644100.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/high-pressured-water-modern-black-automobile-get-cleaned-inside-of-car-wash-station-3-800x526.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 182515,
+            "dimensions": [
+                1920,
+                1261
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-3JFNJRN"
+        },
+        {
+            "filename": "lorenzo-hamers-IRvKXFfFBE8-unsplash.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/lorenzo-hamers-IRvKXFfFBE8-unsplash-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 245344,
+            "dimensions": [
+                1000,
+                1500
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/IRvKXFfFBE8"
+        },
+        {
+            "filename": "blue-car-wash-concept-e1627461625498.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/blue-car-wash-concept-800x573.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 294265,
+            "dimensions": [
+                1920,
+                1376
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PR5SUEK"
+        },
+        {
+            "filename": "man-polish-a-car-in-a-garage-e1627461679822.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/man-polish-a-car-in-a-garage-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 184336,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-ENDJJ6K"
+        },
+        {
+            "filename": "happy-middle-aged-business-woman-holding-notebook-FMHYDAY.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/happy-middle-aged-business-woman-holding-notebook-FMHYDAY-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 56779,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FMHYDAY"
+        },
+        {
+            "filename": "man-organizing-work-6EK8JYX.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/man-organizing-work-6EK8JYX-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 55374,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6EK8JYX"
+        },
+        {
+            "filename": "leader-by-workplace-AKS3TNL.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/leader-by-workplace-AKS3TNL-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 39975,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-AKS3TNL"
+        },
+        {
+            "filename": "cheerful-african-american-programmer-looking-at-ca-VPSTAKR.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/cheerful-african-american-programmer-looking-at-ca-VPSTAKR-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 56840,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-VPSTAKR"
+        },
+        {
+            "filename": "man-worker-washing-car-s-alloy-rims-on-a-car-wash-e1627461837341.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/man-worker-washing-car-s-alloy-rims-on-a-car-wash-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 302059,
+            "dimensions": [
+                1820,
+                1213
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PQGG6PC"
+        },
+        {
+            "filename": "cropped-view-of-car-cleaner-polishing-car-with-polish-machine-e1627461778209.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/cropped-view-of-car-cleaner-polishing-car-with-polish-machine-800x1199.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 166635,
+            "dimensions": [
+                1000,
+                1498
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-8DRQA5Y"
+        },
+        {
+            "filename": "carwash-worker-cleans-seats-with-steam-cleaner-e1627461805708.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/carwash-worker-cleans-seats-with-steam-cleaner-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 189902,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NPY8BSC"
+        },
+        {
+            "filename": "daniel-kefeli-uCp1YSCC-M-unsplash.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/daniel-kefeli-uCp1YSCC-M-unsplash-800x1362.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 294811,
+            "dimensions": [
+                1000,
+                1702
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/-uCp1YSCC-M"
+        },
+        {
+            "filename": "modern-black-automobile-get-cleaned-by-man-inside-of-car-wash-station-e1627461817470.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/modern-black-automobile-get-cleaned-by-man-inside-of-car-wash-station-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 210080,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-7YZGEEE"
+        },
+        {
+            "filename": "leather-texture-e1627461857727.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/leather-texture-800x572.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 298298,
+            "dimensions": [
+                1440,
+                1030
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-PVZJMRG"
+        },
+        {
+            "filename": "carwash-cleaning-the-wheels-with-a-special-agent-e1627461873304.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/carwash-cleaning-the-wheels-with-a-special-agent-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 279378,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3FX2CDB"
+        },
+        {
+            "filename": "carwash-service-worker-soaps-glasses-e1627462007770.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/carwash-service-worker-soaps-glasses-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 208074,
+            "dimensions": [
+                1440,
+                961
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-A26XTPJ"
+        },
+        {
+            "filename": "dry-cleaning-of-car-interior-with-vacuum-cleaner-e1627462020242.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/dry-cleaning-of-car-interior-with-vacuum-cleaner-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 191272,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-TUZA9QS"
+        },
+        {
+            "filename": "cropped-view-of-car-cleaner-vacuuming-car-interior-e1627462031775.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/cropped-view-of-car-cleaner-vacuuming-car-interior-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 186794,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-45Q345X"
+        },
+        {
+            "filename": "professional-car-engine-cleaning-e1627462041389.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/professional-car-engine-cleaning-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 205955,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GCVRVP6"
+        },
+        {
+            "filename": "carwash-removing-dust-and-dirt-with-steam-cleaner-e1627462050510.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/carwash-removing-dust-and-dirt-with-steam-cleaner-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 181877,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GTKRSCD"
+        },
+        {
+            "filename": "modern-black-automobile-get-cleaned-by-woman-inside-of-car-wash-station-e1627462060163.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/modern-black-automobile-get-cleaned-by-woman-inside-of-car-wash-station-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 277402,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5D9M74V"
+        },
+        {
+            "filename": "male-washer-in-uniform-on-automatic-car-wash-4TY5E9B.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/male-washer-in-uniform-on-automatic-car-wash-4TY5E9B-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 85320,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-4TY5E9B"
+        },
+        {
+            "filename": "hands-of-car-mechanic-with-wrench-in-garage-W6C898N.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/hands-of-car-mechanic-with-wrench-in-garage-W6C898N-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 96680,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-W6C898N"
+        },
+        {
+            "filename": "man-worker-washing-windshield-with-sponge-on-a-car-wash-e1627462140572.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/man-worker-washing-windshield-with-sponge-on-a-car-wash-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 293250,
+            "dimensions": [
+                1820,
+                1213
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PSHZBCQ"
+        },
+        {
+            "filename": "male-worker-in-uniform-polishing-new-modern-car-conception-of-service-e1627462097208.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/male-worker-in-uniform-polishing-new-modern-car-conception-of-service-e1627370079532-800x1056.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 161423,
+            "dimensions": [
+                1000,
+                1320
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-CBLTHY8"
+        },
+        {
+            "filename": "carwash-service-male-worker-removes-dust-and-dirt-e1627462120995.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/carwash-service-male-worker-removes-dust-and-dirt-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 289958,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-QYHWMSA"
+        },
+        {
+            "filename": "vehicle-washing-in-the-car-wash-e1627462086854.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/vehicle-washing-in-the-car-wash-800x544.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 307365,
+            "dimensions": [
+                1240,
+                843
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-8S2YBZD"
+        },
+        {
+            "filename": "modern-black-automobile-get-cleaned-by-woman-inside-of-car-wash-station-1-e1627462150938.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/modern-black-automobile-get-cleaned-by-woman-inside-of-car-wash-station-1-800x444.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 260283,
+            "dimensions": [
+                1920,
+                1066
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-XJDU97T"
+        },
+        {
+            "filename": "professional-cleaning-and-car-wash-in-the-car-showroom-e1627462161345.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/professional-cleaning-and-car-wash-in-the-car-showroom-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 121070,
+            "dimensions": [
+                1440,
+                961
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-6EZ9BNZ"
+        },
+        {
+            "filename": "receptionist-returning-credit-card-e1627462215752.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/receptionist-returning-credit-card-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 149236,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-7ZNNYHL"
+        },
+        {
+            "filename": "cropped-view-of-car-cleaner-polishing-headlamp-with-polish-machine-e1627462279989.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/cropped-view-of-car-cleaner-polishing-headlamp-with-polish-machine-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 234704,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DQLC9Q6"
+        },
+        {
+            "filename": "carwash-service-male-worker-in-gloves-using-spray-e1627462259147.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/carwash-service-male-worker-in-gloves-using-spray-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 196147,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-BMGFKPY"
+        },
+        {
+            "filename": "black-car-in-automatic-car-wash-e1627461439361.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/black-car-in-automatic-car-wash-800x698.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 283076,
+            "dimensions": [
+                1240,
+                1082
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-MBNMLUB"
+        },
+        {
+            "filename": "worker-provides-professional-car-interior-cleaning-e1627462270804.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/worker-provides-professional-car-interior-cleaning-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 233764,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FCNPSM3"
+        },
+        {
+            "filename": "workers-wiping-vehicle-body-with-microfiber-at-the-service-e1627462290509.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/workers-wiping-vehicle-body-with-microfiber-at-the-service-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 228671,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NW8X7BV"
+        },
+        {
+            "filename": "logo2-LXPU6BM.png-e1627461792614.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/logo2-LXPU6BM.png-800x171.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 72931,
+            "dimensions": [
+                1000,
+                214
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-LXPU6BM"
+        },
+        {
+            "filename": "logo3-LXPU6BM-e1627461763400.png",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/logo3-LXPU6BM-800x218.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 72296,
+            "dimensions": [
+                1000,
+                272
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-LXPU6BM"
+        },
+        {
+            "filename": "man-worker-washing-car-on-a-car-wash-e1627462226298.jpg",
+            "thumbnail_url": "https:\/\/templatekit.jegtheme.com\/otowash\/wp-content\/uploads\/sites\/128\/2021\/07\/man-worker-washing-car-on-a-car-wash-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 252512,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PWLW2U5"
+        }
+    ]
+}
