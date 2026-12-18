@@ -1,10 +1,10 @@
 @font-face {
     font-family: 'xs-onboard-icons';
-    src:  url('http://localhost/RaihanShop./wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk');
-    src:  url('http://localhost/RaihanShop./wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk#iefix') format('embedded-opentype'),
-      url('http://localhost/RaihanShop./wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.ttf?osnmrk') format('truetype'),
-      url('http://localhost/RaihanShop./wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.woff?osnmrk') format('woff'),
-      url('http://localhost/RaihanShop./wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.svg?osnmrk#xs-onboard-icons') format('svg');
+    src:  url('https://website-raihan.vercel.app/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk');
+    src:  url('https://website-raihan.vercel.app/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk#iefix') format('embedded-opentype'),
+      url('https://website-raihan.vercel.app/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.ttf?osnmrk') format('truetype'),
+      url('https://website-raihan.vercel.app/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.woff?osnmrk') format('woff'),
+      url('https://website-raihan.vercel.app/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.svg?osnmrk#xs-onboard-icons') format('svg');
     font-weight: normal;
     font-style: normal;
     font-display: block;
